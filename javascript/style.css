@@ -1,0 +1,18 @@
+body {
+	font-family: sans-serif;
+	max-width: 640px;
+	margin: 40px auto;
+	padding: 0 16px;
+}
+
+#output {
+	border: 2px solid #333;
+	border-radius: 8px;
+	padding: 16px;
+	min-height: 120px;
+	margin-top: 16px;
+}
+
+#output img {
+	max-width: 100%;
+}
