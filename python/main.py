@@ -1,11 +1,12 @@
-# API Playground — pick an API from the README, fetch it, display the result
-# Run: python3 main.py  (stdlib only, no pip installs)
+# API Playground — pick an API from the main README, fetch it, display it.
+# Run: python3 main.py
 
 import json
+from urllib.error import HTTPError
 from urllib.request import Request, urlopen
 
 
-# fetches a URL and returns the parsed JSON — this part is done for you
+# Given: downloads a URL and returns the parsed JSON
 # (some APIs reject Python's default user-agent, hence the header)
 def fetch_json(url):
     req = Request(url, headers={"User-Agent": "code-club-rdu"})
@@ -13,21 +14,30 @@ def fetch_json(url):
         return json.load(res)
 
 
+# Pattern: one function, one job — fetching and displaying stay separate.
+
+
+# STEP 1: fetch your API's example URL and return the result, e.g.
+#   return fetch_json("https://dog.ceo/api/breeds/image/random")
+def fetch_data():
+    pass  # TODO
+
+
+# STEP 2: pull out 2-3 fields and print them with labels
+#   print(f"Breed: {breed}")
+def display(data):
+    pass  # TODO
+
+
+# STEP 3: loop — input(), build the URL from the answer, fetch, display.
+# Blank answer quits. Bad input? try/except HTTPError.
 def main():
     print("Pick an API and fetch something!")
-
-    # STEP 1: fetch a URL from your chosen API, e.g.
-    #   data = fetch_json("https://dog.ceo/api/breeds/image/random")
-
-    # STEP 2: print the raw data to see its shape
-    #   print(data)
-
-    # STEP 3: display it nicely — pull out the fields you care about,
-    # format them, print a little report
-
-    # STEP 4: make it yours — take input() from the user, loop for
-    # repeat lookups, add a second API... see the Ideas list in the README
+    # TODO
 
 
 if __name__ == "__main__":
     main()
+
+
+# STEP 4: go further — second API, cache to a file, or the README Ideas list

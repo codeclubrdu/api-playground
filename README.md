@@ -5,7 +5,18 @@ Code Club RDU in-meeting project — fetch data from a real public API and displ
 ## Folders
 
 - `javascript/` — renders in-browser. The HTML and CSS are provided; `index.js` already grabs the output element. Fetch your API and render the result into the page. Open `index.html` in a browser to run it.
-- `python/` — renders in the console. `main.py` has a working `fetch_json` helper; fetch your API and print the result nicely.
+- `python/` — renders in the console. `main.py` has a working `fetch_json` helper; build it up step by step: see raw data, shape it into a report, make it interactive.
+
+Each folder's README has step-by-step guidance with links to the right docs.
+
+## No-setup option: GitHub Codespaces
+
+We all work in this one repo, on branches — like a real team:
+
+1. Get write access: drop your GitHub username in the Discord and a lead will add you as a collaborator
+2. Green **Code** button → **Codespaces** tab → **Create codespace on main** (~30s to load)
+3. First thing, make your team's branch: `git switch -c your-team-name` in the terminal
+4. Commit + push from the Source Control panel as you go; open a Pull Request when you want eyes on your work
 
 ## Pick an API
 

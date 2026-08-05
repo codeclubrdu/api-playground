@@ -1,25 +1,29 @@
-// API Playground — pick an API from the README, fetch it, display the result
+// API Playground — pick an API from the main README, fetch it, display it.
+// Run: open index.html in a browser
 
 // the div on the page where your results go
 const output = document.getElementById("output");
 
+// Pattern: one function, one job — fetching and rendering stay separate.
+
+// STEP 1: fetch your API's example URL and return the parsed JSON, e.g.
+async function fetchData() {
+	// TODO
+}
+
+// STEP 2: pull out 2-3 fields and put them on the page
+function render(data) {
+	// TODO
+}
+
+// STEP 3: wire it up — fetch, then render. console.log(data) first to
+// see the shape. Then add a button or input that fetches again.
 async function main() {
 	output.textContent = "Pick an API and fetch something!";
-
-	// STEP 1: fetch a URL from your chosen API, e.g.
-	//   const res = await fetch("https://dog.ceo/api/breeds/image/random");
-	//   const data = await res.json();
-
-	// STEP 2: log it to see the shape (open the browser console with F12)
-	//   console.log(data);
-
-	// STEP 3: display it — set output.textContent, or build elements:
-	//   const img = document.createElement("img");
-	//   img.src = data.message;
-	//   output.replaceChildren(img);
-
-	// STEP 4: make it yours — a button for the next fetch, an input to
-	// search, nicer formatting... see the Ideas list in the README
+	// TODO
 }
 
 main();
+
+// STEP 4: go further — loading state, handle a bad fetch (res.ok),
+// second API, or the README Ideas list
